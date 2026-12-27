@@ -11,4 +11,4 @@ Get the newest version from [Releases](https://github.com/Lonewalker-Studios/Lon
 
 **Windows without internet:** also download the `.nsis.7z` file and keep it in the same folder as the installer.
 
-This repository only holds downloads. The source code isn't published here.
+This repository only holds downloads. The source code is in [LonewalkerOffice](https://github.com/Lonewalker-Studios/LonewalkerOffice).
